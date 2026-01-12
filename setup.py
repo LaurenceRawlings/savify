@@ -15,8 +15,8 @@ setup_requirements = ['pytest-runner', ]
 test_requirements = ['pytest>=3', ]
 
 setup(
-    author="Laurence Rawlings",
-    author_email='contact@laurencerawlings.com',
+    author="Fabio Massaretto",
+    author_email='fabio_no_more@yahoo.com.br',
     python_requires='>=3.6',
     classifiers=[
         'Development Status :: 2 - Pre-Alpha',
@@ -38,13 +38,13 @@ setup(
     license="MIT license",
     long_description=readme,
     include_package_data=True,
-    keywords='savify, spotify, downloader, mp3, save, playlist',
-    name='savify',
+    keywords='savify2, spotify, downloader, mp3, save, playlist',
+    name='savify2',
     packages=find_packages(include=['savify', 'savify.*']),
     setup_requires=setup_requirements,
     test_suite='tests',
     tests_require=test_requirements,
-    url='https://github.com/LaurenceRawlings/savify',
-    version='2.3.4',
+    url='https://github.com/fmassaretto/savify',
+    version='2.3.5',
     zip_safe=False,
 )
